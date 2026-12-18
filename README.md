@@ -7,7 +7,7 @@
 A full-stack food delivery platform with restaurant discovery, a live cart, checkout, real-time order tracking and a kitchen admin dashboard, built on the **MERN** stack.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://wing-food-delivery.onrender.com/)
-[![Demo Video](https://img.shields.io/badge/Demo_Video-Watch-1F1F1F?style=for-the-badge&logo=youtube&logoColor=white)](docs/demo.mp4)
+[![Demo Video](https://img.shields.io/badge/Demo_Video-Watch-1F1F1F?"C:\Users\Admin\OneDrive\Videos\Screen Recordings\Screen Recording 2026-12-18 172235.mp4")](docs/demo.mp4)
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
