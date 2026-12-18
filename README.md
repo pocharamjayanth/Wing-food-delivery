@@ -220,15 +220,15 @@ npm run build      # outputs to frontend/dist
 
 | Create an account| Discover restaurants |
 |:---:|:---:|
-<img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/77860c7b-de67-4d63-bcd8-a8766f6f3036" /> <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/b9518a79-f2d4-4709-b22f-fdc6055ac79d" />
+| <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/77860c7b-de67-4d63-bcd8-a8766f6f3036" /> | <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/b9518a79-f2d4-4709-b22f-fdc6055ac79d" /> |
 
 | Menu and cart | Checkout and payment |
 |:---:|:---:|
-<img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/30a80286-5564-4053-955f-fe520d173dea" /> <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/78ce996a-fabe-48ab-8f6a-aabe90541c1d" />
+|<img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/30a80286-5564-4053-955f-fe520d173dea" /> | <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/78ce996a-fabe-48ab-8f6a-aabe90541c1d" /> |
 
 | Live order tracking | Kitchen admin dashboard |
 |:---:|:---:|
-<img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/6b5fb1d1-93e2-4341-a8d5-447dd777efb3" /> <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/80ecfd23-6d6c-4fd5-a5e7-8790e0c0c30c" />
+|<img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/6b5fb1d1-93e2-4341-a8d5-447dd777efb3" /> | <img width="1600" height="901" alt="image" src="https://github.com/user-attachments/assets/80ecfd23-6d6c-4fd5-a5e7-8790e0c0c30c" /> |
 
 
 ---
