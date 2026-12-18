@@ -15,7 +15,7 @@ A full-stack food delivery platform with restaurant discovery, a live cart, chec
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 
-<a href=<img src="docs/discover.png" alt="Wing: restaurant discovery" width="850"></a>
+<a href=< alt="Wing: restaurant discovery" width="850"></a>
 
 </div>
 
@@ -48,7 +48,6 @@ A full-stack food delivery platform with restaurant discovery, a live cart, chec
 |---|---|
 | **Live demo** | https://wing-food-delivery.onrender.com/ |
 | **Repository** | https://github.com/pocharamjayanth/Wing-food-delivery |
-| **Demo video** | [`docs/demo.mp4`](docs/demo.mp4) |
 | **Author** | Jayanth Pocharam |
 
 ---
@@ -216,23 +215,18 @@ npm run build      # outputs to frontend/dist
 
 ## 7. Screenshots and demo
 
-### 🎬 Demo video
-
-> [**▶ Watch the full walkthrough (`docs/demo.mp4`)**](docs/demo.mp4): sign-up, discovery, cart, checkout, order tracking and the kitchen dashboard in about 75 seconds.
 
 ### Customer journey
 
 | Create an account | Discover restaurants |
 |:---:|:---:|
-| <img src="docs/signup.png" alt="Sign up screen" width="420"> | <img src="docs/discover.png" alt="Restaurant discovery" width="420"> |
+
 
 | Menu and cart | Checkout and payment |
 |:---:|:---:|
-| <img src="docs/menu-cart.png" alt="Menu and cart" width="420"> | <img src="docs/checkout.png" alt="Checkout" width="420"> |
 
 | Live order tracking | Kitchen admin dashboard |
 |:---:|:---:|
-| <img src="docs/tracking.png" alt="Order tracking" width="420"> | <img src="docs/admin.png" alt="Admin dashboard" width="420"> |
 
 ---
 
