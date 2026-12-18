@@ -28,7 +28,7 @@ A full-stack food delivery platform with restaurant discovery, a live cart, chec
 4. [Application architecture](#4-application-architecture)
 5. [Setup and installation](#5-setup-and-installation)
 6. [Running the application](#6-running-the-application)
-7. [Screenshots and demo](#7-screenshots-and-demo)
+7. [Screenshots](#7-screenshots)
 8. [AI development experience (Code0)](#8-ai-development-experience-code0)
 9. [Specific tasks where I used Code0](#9-specific-tasks-where-i-used-code0)
 10. [Testing, known limitations and roadmap](#10-testing-known-limitations-and-roadmap)
@@ -212,7 +212,7 @@ npm run build      # outputs to frontend/dist
 
 ---
 
-## 7. Screenshots and demo
+## 7. Screenshots
 
 
 
